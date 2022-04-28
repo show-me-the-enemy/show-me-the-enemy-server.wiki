@@ -26,20 +26,21 @@ Content-Type: application/json
 SUCCESS  
 ```
 {
-   "username": "gwangjin",
+    "statusCode": 201,
+    "username": "gwangjin"
 }
 ```
 FAIL
 ```
 {
-    "timestamp": "2022-04-28T21:58:42.536239",
+    "statusCode": 400,
     "message": "The passwords do not match",
     "details": "uri=/api/auth/register"
 }
 ```
 ```
 {
-    "timestamp": "2022-04-28T22:00:41.915841",
+    "statusCode": 400,
     "message": "Username already exists",
     "details": "uri=/api/auth/register"
 }
