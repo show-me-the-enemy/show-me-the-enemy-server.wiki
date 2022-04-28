@@ -1,7 +1,7 @@
 ## URL  
 |  <center>Method</center> |  <center>Path</center> |  <center>Description</center> |
 |:--------:|:--------:|:--------:|
-|<center>POST</center> | <center>/api/auth/register</center> |<center>sign up</center>|
+|<center>POST</center> | <center>/api/auth/login</center> |<center>login</center>|
 
 ## Request 
 ### Header
