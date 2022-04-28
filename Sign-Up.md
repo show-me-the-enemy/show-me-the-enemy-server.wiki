@@ -22,15 +22,18 @@ Content-Type: application/json
 }
 ```
 ## Response
-### Body 
-SUCCESS  
+### SUCCESS
+#### Status Code (201)
+#### Body
 ```
 {
     "statusCode": 201,
     "username": "gwangjin"
 }
 ```
-FAIL
+### FAIL
+#### Status Code (400)
+#### Body
 ```
 {
     "statusCode": 400,
