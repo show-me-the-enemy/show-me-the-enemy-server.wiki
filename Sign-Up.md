@@ -32,7 +32,6 @@ Content-Type: application/json
 }
 ```
 ### FAIL
-#### Passwords do not match
 #### Status Code (400)
 #### Body
 ```
@@ -42,7 +41,6 @@ Content-Type: application/json
     "details": "uri=/api/auth/register"
 }
 ```
-#### Username already exists
 #### Status Code (400)
 #### Body
 ```
