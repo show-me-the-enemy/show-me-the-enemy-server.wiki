@@ -1,4 +1,3 @@
-# SIGN UP
 ## URL  
 |  <center>Method</center> |  <center>Path</center> |  <center>Description</center> |
 |:--------:|:--------:|:--------:|
