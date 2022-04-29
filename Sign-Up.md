@@ -9,16 +9,16 @@
 Content-Type: application/json
 ```
 ### Body 
-|  <center>Variable</center> |  <center>Data Type</center> |  <center>Description</center> |
-|:--------:|:--------:|:--------:|
-|<center>username</center> | <center>STRING</center> |<center>username</center>|
-|<center>password</center> | <center>STRING</center> |<center>password</center>|
-|<center>matchingPassword</center> | <center>STRING</center> |<center>matchingPassword</center>|
+|  <center>Variable</center> |  <center>Data Type</center> |  <center>Description</center> | |  <center>Validation</center> |
+|:--------:|:--------:|:--------:|:--------:|
+|<center>username</center> | <center>STRING</center> |<center>username</center>| |<center>at least 6 characters long</center>|
+|<center>password</center> | <center>STRING</center> |<center>password</center>| |<center>at least 8 characters long</center>|
+|<center>matchingPassword</center> | <center>STRING</center> |<center>matchingPassword</center>| |<center>at least 8 characters long</center>|
 ```
 {
     "username": "gwangjin",
-    "password": "1234",
-    "matchingPassword": "1234"
+    "password": "12345678",
+    "matchingPassword": "12345678"
 }
 ```
 ## Response
