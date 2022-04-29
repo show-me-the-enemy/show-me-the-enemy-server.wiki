@@ -11,9 +11,9 @@ Content-Type: application/json
 ### Body 
 |  <center>Variable</center> |  <center>Data Type</center> |  <center>Description</center> |  <center>Validation</center> | 
 |:--------:|:--------:|:--------:|:--------:|
-|<center>username</center> | <center>STRING</center> |<center>username</center>| |<center>at least 6 characters long</center>|
-|<center>password</center> | <center>STRING</center> |<center>password</center>| |<center>at least 8 characters long</center>|
-|<center>matchingPassword</center> | <center>STRING</center> |<center>matchingPassword</center>| |<center>at least 8 characters long</center>|
+|<center>username</center> | <center>STRING</center> |<center>username</center>| <center>at least 6 characters long</center>|
+|<center>password</center> | <center>STRING</center> |<center>password</center>| <center>at least 8 characters long</center>|
+|<center>matchingPassword</center> | <center>STRING</center> |<center>matchingPassword</center>| <center>at least 8 characters long</center>|
 ```
 {
     "username": "gwangjin",
