@@ -16,7 +16,7 @@ Content-Type: application/x-www-form-urlencoded
 ```
 {
     "username": "gwangjin",
-    "password": "1234",
+    "password": "12345678",
 }
 ```
 ## Response
