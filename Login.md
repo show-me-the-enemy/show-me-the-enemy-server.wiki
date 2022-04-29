@@ -8,7 +8,7 @@
 ```
 Content-Type: application/x-www-form-urlencoded
 ```
-### Body 
+### Body (Key/Value)
 |  <center>Variable</center> |  <center>Data Type</center> |  <center>Description</center> |
 |:--------:|:--------:|:--------:|
 |<center>username</center> | <center>STRING</center> |<center>username</center>|
@@ -18,6 +18,15 @@ Content-Type: application/x-www-form-urlencoded
     "username": "gwangjin",
     "password": "12345678",
 }
+```
+### Example
+```
+WWWForm form = new WWWForm();
+form.AddField("username", "gwangjin");
+form.AddField("password", "12345678");
+ 
+UnityWebRequest www = UnityWebRequest.Post("http://ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com:8080/api/auth/login", form);
+www.SetRequestHeader("Content-Type", "application/x-www-form-urlencoded");
 ```
 ## Response
 ### SUCCESS
