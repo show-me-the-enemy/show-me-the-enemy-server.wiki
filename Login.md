@@ -19,8 +19,8 @@ Content-Type: application/x-www-form-urlencoded
     "password": "12345678",
 }
 ```
-### Example
-```
+### Unity Example
+```C#
 WWWForm form = new WWWForm();
 form.AddField("username", "gwangjin");
 form.AddField("password", "12345678");
