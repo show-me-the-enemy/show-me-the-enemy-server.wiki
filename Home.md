@@ -7,7 +7,10 @@ ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com
 8080
 
 ## STOMP over WebSocket
-[Connect]()  
+URL for WebSocket connection : ws://ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com:8080/ws-gameplay/websocket
+
+생성 된 게임 방 구독
+/sub/games/{id}
 
 ## APIs
 [Sign Up](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Sign-Up)  
