@@ -23,3 +23,14 @@ Bearer와 accessToken 사이에 꼭 띄어쓰기 넣어주세요!
     "status": "IN_PROGRESS"
 }
 ```
+### FAIL
+#### Status Code (404)
+#### Body
+```
+{
+    "statusCode": 404,
+    "message": "Game not found",
+    "details": "uri=/api/games/connect/random/hyunho"
+}
+```
+
