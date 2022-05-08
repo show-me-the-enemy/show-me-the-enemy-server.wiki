@@ -6,7 +6,7 @@ ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com
 ## Port
 8080
 
-## WebSocket + STOMP
+## STOMP over WebSocket
 [Connect]()  
 
 ## APIs
