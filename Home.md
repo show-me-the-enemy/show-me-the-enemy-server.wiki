@@ -7,7 +7,7 @@ ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com
 8080
 
 ## STOMP over WebSocket
-URL for WebSocket connection : ws://ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com:8080/ws-gameplay/websocket
+URL for WebSocket connection :  ws://ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com:8080/ws-gameplay/websocket
 
 생성 된 게임 방 구독
 /sub/games/{id}
