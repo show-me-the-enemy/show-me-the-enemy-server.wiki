@@ -26,3 +26,4 @@ ws://ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com:8080/ws-gameplay/webso
 [Update UserGameResult](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Update-UserGameResult)  
 [Update Game Status To Finished](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Update-Game-Status-To-Finished)  
 [Delete All Games](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Delete-All-Games)  
+[Build UP Time](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/BUILD-UP-TIME)
