@@ -1,14 +1,13 @@
 ## URL  
 |  <center>Method</center> |  <center>Path</center> |  <center>Description</center> |
 |:--------:|:--------:|:--------:|
-|<center>POST</center> | <center>/api/games/connect/random/{username}</center> |<center>Join any New Game</center>|
+|<center>DELETE</center> | <center>/api/games/{id}</center> |<center>Delete game by given id</center>|
 
 ## Request 
-### Header
+### HEADER
 ```
 Authorization: Bearer accessToken
 ```
-Bearer와 accessToken 사이에 꼭 띄어쓰기 넣어주세요!
 
 ## Response
 ### SUCCESS
