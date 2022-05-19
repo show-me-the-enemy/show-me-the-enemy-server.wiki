@@ -12,3 +12,14 @@ Authorization: Bearer accessToken
 ## Response
 ### SUCCESS
 #### Status Code (200)
+
+### FAIL
+#### Status Code (404)
+#### Body
+```
+{
+    "statusCode": 404,
+    "message": "Game not found",
+    "details": "uri=/api/users"
+}
+```
