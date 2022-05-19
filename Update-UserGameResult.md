@@ -40,7 +40,7 @@ Authorization: Bearer accessToken
 }
 ```
 ### FAIL
-#### Status Code (400)
+#### Status Code (404)
 #### Body
 ```
 {
