@@ -49,3 +49,6 @@ Content-Type: application/json
 }
 ```
 
+참고
+- 현재 유저의 최대 라운드 수보다 라운드가 적으면 갱신되지 않는다.
+- 승자만 crystal이 더해진다. (바꿀 수도 있다)
