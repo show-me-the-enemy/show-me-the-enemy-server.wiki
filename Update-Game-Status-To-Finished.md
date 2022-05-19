@@ -12,6 +12,15 @@ Authorization: Bearer accessToken
 ## Response
 ### SUCCESS
 #### Status Code (200)
+```
+{
+    "statusCode": 200,
+    "id": 1,
+    "firstUsername": "gwangjin",
+    "secondUsername": "hyunho",
+    "status": "FINISHED"
+}
+```
 
 ### FAIL
 #### Status Code (404)
@@ -20,6 +29,6 @@ Authorization: Bearer accessToken
 {
     "statusCode": 404,
     "message": "Game not found",
-    "details": "uri=/api/games/{id}"
+    "details": "uri=/api/games/1"
 }
 ```
