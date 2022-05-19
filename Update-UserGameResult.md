@@ -22,19 +22,20 @@ Content-Type: application/json
   "username": "gwangjin",
   "numRound": "5",
   "crystal": "1500",
-  "won": "win"
+  "won": "true"
 }
 ```
 ## Response
 ### SUCCESS
-#### Status Code (201)
+#### Status Code (200)
 #### Body
 ```
 {
-    "statusCode": 201,
-    "message": "gwangjin is logged in correct",
-    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJnd2FuZ2ppbiIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9hcGkvYXV0aC9sb2dpbiIsImV4cCI6MTY1MTE1ODk4N30.-09kY9a25lm8d8XSB9eGvsUYSM6vMVvur6etXX86CMc",
-    "refreshToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJnd2FuZ2ppbiIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC9hcGkvYXV0aC9sb2dpbiIsImV4cCI6MTY1MTE2MDE4N30.-BOAnh87pGKakN0mGwD0n-MlUfM2nIYzMPPP92-QRMc"
+    "statusCode": 200,
+    "username": "gwangjin",
+    "maxRound": 5,
+    "crystal": 1500,
+    "numWins": 1
 }
 ```
 ### FAIL
@@ -42,9 +43,9 @@ Content-Type: application/json
 #### Body
 ```
 {
-    "statusCode": 400,
-    "message": "Invalid username or password",
-    "details": "/api/auth/login"
+    "statusCode": 404,
+    "message": "Game not found",
+    "details": "uri=/api/users"
 }
 ```
 
