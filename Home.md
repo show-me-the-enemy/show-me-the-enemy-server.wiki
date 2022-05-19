@@ -13,7 +13,7 @@ ws://ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com:8080/ws-gameplay/webso
 생성 된 게임 방 구독  
 /sub/games/{id}
 
-##피니쉬 할 때 순서
+## 피니쉬 할 때 순서
 (죽은 사람)Update Game Status To Finished -> 두 플레이어에게 구독된 웹소켓으로 동시에 FINISHED status Json 메세지 response 받은 후 웹소켓 구독 취소 
 -> Update UserGameResult -> 업데이트 성공 시 "statusCode": 200 와 함께 body로 response(문서 참고) -> Delete Game By Id -> Status Code (200) response
  
