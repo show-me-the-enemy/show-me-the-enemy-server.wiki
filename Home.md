@@ -19,6 +19,6 @@ ws://ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com:8080/ws-gameplay/webso
 [Create Game](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Create-Game)  
 [Join any New Game](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Join-any-New-Game)  
 [Delete Game By Id](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Delete-Game-By-Id)  
-[Update UserGameResult]()  
+[Update UserGameResult](https://github.com/show-me-the-enemy/show-me-the-enemy-server/wiki/Update-UserGameResult)  
 [Update Game Status To Finished]()  
 [Delete All Games]()  
