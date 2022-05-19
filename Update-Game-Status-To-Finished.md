@@ -20,6 +20,6 @@ Authorization: Bearer accessToken
 {
     "statusCode": 404,
     "message": "Game not found",
-    "details": "uri=/api/users"
+    "details": "uri=/api/games/{id}"
 }
 ```
