@@ -7,6 +7,7 @@
 ### HEADER
 ```
 Content-Type: application/json
+Authorization: Bearer accessToken
 ```
 ### BODY
 |  <center>Variable</center> |  <center>Data Type</center> |  <center>Description</center> |
