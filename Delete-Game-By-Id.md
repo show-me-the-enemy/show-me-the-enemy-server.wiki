@@ -3,7 +3,7 @@
 |:--------:|:--------:|:--------:|
 |<center>DELETE</center> | <center>/api/games/{id}</center> |<center>Delete game by given id</center>|
 
-## Request 
+## HTTP Request 
 ### HEADER
 ```
 Authorization: Bearer accessToken
@@ -11,25 +11,14 @@ Authorization: Bearer accessToken
 
 ## Response
 ### SUCCESS
-#### Status Code (201)
-#### Body
-```
-{
-    "statusCode": 201,
-    "id": 1,
-    "firstUsername": "gwangjin",
-    "secondUsername": "hyunho",
-    "status": "IN_PROGRESS"
-}
-```
+#### Status Code (200)
+
 ### FAIL
-#### Status Code (404)
+#### Status Code (403)
 #### Body
 ```
 {
-    "statusCode": 404,
-    "message": "Game not found",
-    "details": "uri=/api/games/connect/random/hyunho"
+    "error_message": "Request processing failed; nested exception is org.springframework.dao.EmptyResultDataAccessException: No class com.mse.showmetheenemyserver.domain.Game entity with id 1 exists!"
 }
 ```
 
