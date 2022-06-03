@@ -1,5 +1,5 @@
 ## Base URL
-| <center>Base URL</center> | <center>Port</center> |
+| <center>HOST</center> | <center>Port</center> |
 |:--------:|:--------:|
 |<center>ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com</center> | <center>8080</center> |
 ## URL  
