@@ -1,9 +1,9 @@
-## Base URL
+## base url
 | <center>Protocol</center> | <center>HOST</center> | <center>Port</center> |
 |:--------:|:--------:|:--------:|
 |<center>HTTP</center> |<center>ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com</center> | <center>8080</center> |
 
-## URL  
+## Request  
 | <center>HTTP Method</center> | <center>Path</center> | <center>Description</center> |
 |:--------:|:--------:|:--------:|
 | <center>GET</center> | <center>/api/games/connect/random/{username}</center> | <center>Join any New Game</center> |
