@@ -1,5 +1,5 @@
 ## URL  
-|  <center>HTTP Method</center> |  <center>Path</center> |  <center>Description</center> ||  <center>Path</center> |  <center>Description</center> |
+|  <center>HTTP Method</center> |  <center>Path</center> |  <center>Description</center> |  <center>Path</center> |  <center>Description</center> |
 |:--------:|:--------:|:--------:|
 |<center>GET</center> | <center>/api/games/connect/random/{username}</center> |<center>Join any New Game</center>|
 
