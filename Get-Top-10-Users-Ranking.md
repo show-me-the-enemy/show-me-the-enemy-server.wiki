@@ -1,41 +1,88 @@
-## base url
-| <center>Protocol</center> | <center>HOST</center> | <center>Port</center> |
+## BASE URL
+| <center>PROTOCOL</center> | <center>HOST</center> | <center>PORT</center> |
 |:--------:|:--------:|:--------:|
 |<center>HTTP</center> |<center>ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com</center> | <center>8080</center> |
 
-## Request  
-| <center>HTTP Method</center> | <center>Path</center> | <center>Description</center> |
+## HTTP REQUEST
+| <center>METHOD</center> | <center>PATH</center> | <center>DESCRIPTION</center> |
 |:--------:|:--------:|:--------:|
-| <center>GET</center> | <center>/api/games/connect/random/{username}</center> | <center>Join any New Game</center> |
+| <center>GET</center> | <center>/api/users/rankings</center> | <center>Get top 10 users ranking list</center> |
 
-## Request 
-### Header
-```
-Authorization: Bearer accessToken
-```
-Bearer와 accessToken 사이에 꼭 띄어쓰기 넣어주세요!
+### Headers
+| <center>KEY</center> | <center>VALUE</center> |
+|:--------:|:--------:|
+| <center>Authorization</center> | <center>Bearer accessToken</center> |
 
-## Response
-### SUCCESS
-#### Status Code (201)
+### Body
+```
+none
+```
+
+## HTTP RESPONSE
+### SUCCESS (200 OK)
 #### Body
 ```
-{
-    "statusCode": 201,
-    "id": 1,
-    "firstUsername": "gwangjin",
-    "secondUsername": "hyunho",
-    "status": "IN_PROGRESS"
-}
+[
+    {
+        "rank": 1,
+        "username": "gwangjin8",
+        "numWins": 13,
+        "maxRound": 7
+    },
+    {
+        "rank": 2,
+        "username": "gwangjin10",
+        "numWins": 10,
+        "maxRound": 3
+    },
+    {
+        "rank": 3,
+        "username": "gwangjin3",
+        "numWins": 7,
+        "maxRound": 5
+    },
+    {
+        "rank": 4,
+        "username": "gwangjin6",
+        "numWins": 6,
+        "maxRound": 13
+    },
+    {
+        "rank": 5,
+        "username": "gwangjin2",
+        "numWins": 5,
+        "maxRound": 7
+    },
+    {
+        "rank": 6,
+        "username": "gwangjin",
+        "numWins": 5,
+        "maxRound": 3
+    },
+    {
+        "rank": 7,
+        "username": "gwangjin1",
+        "numWins": 5,
+        "maxRound": 1
+    },
+    {
+        "rank": 8,
+        "username": "gwangjin9",
+        "numWins": 3,
+        "maxRound": 5
+    },
+    {
+        "rank": 9,
+        "username": "gwangjin7",
+        "numWins": 3,
+        "maxRound": 3
+    },
+    {
+        "rank": 10,
+        "username": "gwangjin4",
+        "numWins": 1,
+        "maxRound": 10
+    }
+]
 ```
-### FAIL
-#### Status Code (404)
-#### Body
-```
-{
-    "statusCode": 404,
-    "message": "Game not found",
-    "details": "uri=/api/games/connect/random/hyunho"
-}
-```
-
+### FAIL (403 Forbidden) - No Authorization
