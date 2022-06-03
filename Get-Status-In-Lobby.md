@@ -1,7 +1,7 @@
 ## URL  
 |  <center>Method</center> |  <center>Path</center> |  <center>Description</center> |
 |:--------:|:--------:|:--------:|
-|<center>GET</center> | <center>/api/users/lobby/{id}</center> |<center>get status in lobby</center>|
+|<center>GET</center> | <center>/api/users/lobby/{username}</center> |<center>get status in lobby</center>|
 
 ## Request 
 ### Header
