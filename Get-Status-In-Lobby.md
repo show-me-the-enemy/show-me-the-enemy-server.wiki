@@ -9,7 +9,6 @@
 Authorization: Bearer accessToken
 ```
 Bearer와 accessToken 사이에 꼭 띄어쓰기 넣어주세요!
-```
 
 ## Response
 ### SUCCESS
