@@ -4,7 +4,7 @@
 |<center>HTTP</center> |<center>ec2-3-37-203-23.ap-northeast-2.compute.amazonaws.com</center> | <center>8080</center> |
 
 ## HTTP REQUEST
-| <center>METHOD</center> | <center>PATH</center> | <center>DESCRIPTION</center> |
+| <center>METHOD</center> | <center>PATH</center> | <center>SHORT DESCRIPTION</center> |
 |:--------:|:--------:|:--------:|
 | <center>GET</center> | <center>/api/users/rankings</center> | <center>Get top 10 users ranking list</center> |
 
