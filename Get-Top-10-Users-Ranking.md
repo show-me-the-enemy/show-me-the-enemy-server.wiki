@@ -1,6 +1,6 @@
 # API DESCRIPTION
-This API is for getting top 10 users ranking based on user's count of wins and max round.  
-When ranking the users, the count of wins has a higher priority than the max round.
+This API is for **getting top 10 users ranking** based on user's count of wins and max round.  
+When ranking the users, the **count of wins has a higher priority than the max round**.
 
 ## BASE URL
 | <center>PROTOCOL</center> | <center>HOST</center> | <center>PORT</center> |
