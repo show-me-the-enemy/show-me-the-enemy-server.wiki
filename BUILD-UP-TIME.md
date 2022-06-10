@@ -18,7 +18,7 @@
     "id": 4,
     "sender": "gwangjin",
     "type": "weapon",
-    "name": "2",
+    "name": "sword",
     "count": 52
 }
 ```
