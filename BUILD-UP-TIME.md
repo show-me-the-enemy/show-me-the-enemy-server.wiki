@@ -16,8 +16,8 @@
 {
     "id": 4,
     "sender": "gwangjin",
-    "numMonsters": 55,
-    "numItem": 2
+    "numMonsters": "55",
+    "numItem": "2"
 }
 ```
 ### Unity Example
