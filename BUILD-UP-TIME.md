@@ -8,16 +8,18 @@
 ### Body (Key/Value)
 |  <center>Variable</center> |  <center>Data Type</center> |  <center>Description</center> |
 |:--------:|:--------:|:--------:|
-|<center>id</center> | <center>STRING</center> |<center>username</center>|
-|<center>sender</center> | <center>STRING</center> |<center>password</center>|
-|<center>numMonsters</center> | <center>STRING</center> |<center>password</center>|
-|<center>numItem</center> | <center>STRING</center> |<center>password</center>|
+|<center>id</center> | <center>STRING</center> |<center>game ID</center>|
+|<center>sender</center> | <center>STRING</center> |<center>sender</center>|
+|<center>type</center> | <center>STRING</center> |<center>item type</center>|
+|<center>name</center> | <center>STRING</center> |<center>item name</center>|
+|<center>count</center> | <center>STRING</center> |<center>count</center>|
 ```
 {
     "id": 4,
     "sender": "gwangjin",
-    "numMonsters": "55",
-    "numItem": "2"
+    "type": "55",
+    "name": "2",
+    "count": 52
 }
 ```
 ### Unity Example
